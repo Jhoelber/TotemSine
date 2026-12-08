@@ -35,34 +35,34 @@
     "@electron-toolkit/preload": "^3.0.2",
     "@electron-toolkit/utils": "^3.0.0",
     "electron-log": "^5.4.4",
-    "electron-updater": "^6.8.9",
-    "json-server": "^1.0.0-alpha.23",
-    "libreoffice-convert": "^1.8.1",
+    "electron-updater": "^6.8.11",
+    "json-server": "^1.0.0-beta.15",
+    "libreoffice-convert": "^1.9.1",
     "pdf-to-printer": "^5.8.0",
     "pdfjs-dist": "^4.10.38",
-    "react-router-dom": "^6.30.4"
+    "react-router-dom": "^7.18.5"
   },
   "devDependencies": {
     "@electron-toolkit/eslint-config-prettier": "^3.0.0",
     "@electron-toolkit/eslint-config-ts": "^3.1.0",
     "@electron-toolkit/tsconfig": "^1.0.1",
-    "@types/node": "^18.19.9",
+    "@types/node": "^22.15.0",
     "@types/react": "^18.2.48",
     "@types/react-dom": "^18.2.18",
-    "@vitejs/plugin-react": "^4.7.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "^10.5.2",
-    "electron": "^40.10.6",
-    "electron-builder": "^26.8.1",
-    "electron-vite": "^2.3.0",
+    "electron": "^42.11.18",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
     "eslint": "^9.38.0",
     "eslint-plugin-react": "^7.37.5",
-    "postcss": "^8.5.16",
+    "postcss": "^8.5.23",
     "prettier": "^3.2.4",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "tailwindcss": "^3.4.19",
-    "typescript": "^5.3.3",
-    "vite": "^5.4.21"
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1"
   },
   "build": {
     "appId": "com.autoAtendimento.totem",
@@ -84,18 +84,13 @@
     ]
   },
   "overrides": {
-    "@babel/runtime": "7.29.2",
-    "@tootallnate/once": "3.0.1",
-    "@xmldom/xmldom": "0.8.13",
-    "braces": "3.0.3",
-    "cross-spawn": "7.0.6",
-    "glob": "10.5.0",
-    "js-yaml": "4.1.1",
-    "jws": "4.0.1",
-    "path-to-regexp": "1.9.0",
-    "picomatch": "2.3.2",
-    "tmp": "0.2.7",
-    "underscore": "1.13.8",
-    "yaml": "1.10.3"
+    "@electron/asar": "^4.3.4",
+    "tar": "^8.1.5",
+    "app-builder-lib": {
+      "minimatch": "^11.0.11"
+    },
+    "temp": {
+      "rimraf": "^6.1.4"
+    }
   }
 }
